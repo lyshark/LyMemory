@@ -155,7 +155,7 @@ int main(int argc, char *argv[])
 
 Compile and run the above code, then retrieve the module base addresses of 'user32.dll' and 'kernel32. dll' from the attached process. The output effect is shown below
 
-![](https://img2023.cnblogs.com/blog/1379525/202303/1379525-20230310192503793-1442965757.png)
+<img width="656" height="325" alt="image" src="https://github.com/user-attachments/assets/44cc5146-b2dd-4b34-bd3c-8fa484ab528d" />
 
 ## Take the base address of the kernel function
 
@@ -195,7 +195,7 @@ int main(int argc, char *argv[])
 
 Run the code snippet shown above to automatically retrieve the memory addresses of three functions: 'NtReadFile', 'NtClose', and 'NtSetEvent'. The output effect is shown below
 
-![](https://img2023.cnblogs.com/blog/1379525/202303/1379525-20230310194415117-1898768319.png)
+<img width="654" height="324" alt="image" src="https://github.com/user-attachments/assets/aeda0d3a-632f-4f7b-993d-16c0f65e8a5c" />
 
 ## Allocate and release heap space
 
@@ -236,7 +236,7 @@ int main(int argc, char *argv[])
 
 After running the above code snippet, the address of 'address' will be allocated in the peer memory, and it will be automatically released after allocation. The output effect is shown below
 
-![](https://img2023.cnblogs.com/blog/1379525/202303/1379525-20230310195357239-1273180574.png)
+<img width="655" height="325" alt="image" src="https://github.com/user-attachments/assets/77d5f566-8c9a-46d5-8fda-56609946bddb" />
 
 ## Read/write memory integer type
 
@@ -284,7 +284,7 @@ int main(int argc, char *argv[])
 
 Compile and run the above code snippet, and the integer type data at '0x0188F828' will be read. The output result is shown below
 
-![](https://img2023.cnblogs.com/blog/1379525/202303/1379525-20230310200638876-1312805205.png)
+<img width="808" height="324" alt="image" src="https://github.com/user-attachments/assets/b5fc7a38-2d58-4a9c-9b5a-b2d199b76c30" />
 
 Write integer types, call 'WriteCacheDWORD' to write 32-bit integers, call 'WriteCacheDWORD64' to write 64 bit integers
 
@@ -328,7 +328,7 @@ int main(int argc, char *argv[])
 
 Compile and run the code, and write '1000' and '2000' to the target process respectively. The code output effect is shown in the following figure
 
-![](https://img2023.cnblogs.com/blog/1379525/202303/1379525-20230310201012760-708834110.png)
+<img width="806" height="330" alt="image" src="https://github.com/user-attachments/assets/35b08341-870a-4af7-84da-ee4c6b019135" />
 
 ## Read/write memory byte set
 
@@ -373,7 +373,7 @@ int main(int argc, char *argv[])
 
 By running the above code snippet, you can start reading the byte set at memory 0x401000, read 8 bytes backwards, and store them in the buffer. The output effect is shown below
 
-![](https://img2023.cnblogs.com/blog/1379525/202303/1379525-20230310201755253-391024990.png)
+<img width="624" height="285" alt="image" src="https://github.com/user-attachments/assets/9aa66b55-2676-419a-b7b1-a3a9ca3809d0" />
 
 Writing a byte set is basically the same as reading it, and the function 'WriteCachebytes' is used to write byte set data. Writing requires passing a defined byte array
 
@@ -412,7 +412,7 @@ int main(int argc, char *argv[])
 
 Run the above code snippet to write the byte set to the '0x401000' memory, and the write effect is shown in the following figure
 
-![](https://img2023.cnblogs.com/blog/1379525/202303/1379525-20230310202319140-1731537474.png)
+<img width="622" height="184" alt="image" src="https://github.com/user-attachments/assets/f3bac955-caee-45ca-a572-cac06fdec980" />
 
 ## Read/Write Memory Floating Point Numbers
 
@@ -462,7 +462,7 @@ int main(int argc, char *argv[])
 
 After running, output two floating-point numbers. Note that double precision is not an error here, but an output issue. The effect image is shown below
 
-![](https://img2023.cnblogs.com/blog/1379525/202303/1379525-20230310203142729-878055283.png)
+<img width="649" height="217" alt="image" src="https://github.com/user-attachments/assets/11bae7d0-1ece-4cbf-9448-4a72878f4cf4" />
 
 So to write data, simply call 'WriteCacheFloat' to achieve the purpose of writing floating-point numbers
 
@@ -498,7 +498,7 @@ int main(int argc, char *argv[])
 
 Taking single precision floating-point numbers as an example, after writing the data, the following effect is output
 
-![](https://img2023.cnblogs.com/blog/1379525/202303/1379525-20230310203444697-1163437321.png)
+<img width="647" height="221" alt="image" src="https://github.com/user-attachments/assets/676472c9-31bb-4837-80e0-bf751b934be1" />
 
 ## Read/write multi-level dynamic offset
 
@@ -554,7 +554,7 @@ int main(int argc, char *argv[])
 
 The above code calculates the base address of the current dynamic address by calling 'ReadDeviationMemory32', and reads the WORD type of memory here through 'ReadCacheDWORD'. The output effect is shown below
 
-![](https://img2023.cnblogs.com/blog/1379525/202303/1379525-20230310204406487-2131274093.png)
+<img width="803" height="421" alt="image" src="https://github.com/user-attachments/assets/20456190-9901-45ca-b869-86da169fc9e9" />
 
 ## Memory Read Write Disassembly
 
@@ -642,4 +642,4 @@ int main(int argc, char *argv[])
 
 After running, the memory area of 0x401000 in the process can be disassembled down 1024 bytes, and the output effect is shown below
 
-![](https://img2023.cnblogs.com/blog/1379525/202303/1379525-20230310210231709-751091641.png)
+<img width="871" height="446" alt="image" src="https://github.com/user-attachments/assets/93b8b2e6-52d4-40c2-8547-34617dff5ffe" />
