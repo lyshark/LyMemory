@@ -86,3 +86,35 @@ int main(int argc, char* argv[])
 After compiling the above code and running it with administrator privileges, the driver will automatically load and output the information shown in the following figure on the debugging board
 
 <img width="656" height="424" alt="image" src="https://github.com/user-attachments/assets/2535927e-91e0-4c88-9460-28d4ed6200cf" />
+
+## Set process binding
+
+If read-write functions are needed, the first step is to set the process PID binding. Usually, the process PID can be bound by passing it in through the Set PID (WORD Pid) function. Once the process is bound, it does not need to be opened again in the future, and it can also prevent multiple detached attachments from causing application layer exceptions. If you need to use PID setting, you can write it this way
+
+```c
+#include "LyMemory.hpp"
+#include <Windows.h>
+#include <iostream>
+
+#pragma comment(lib,"advapi32.lib")
+
+int main(int argc, char *argv[])
+{
+	LyMemoryLib DriveControl;
+
+	DriveControl.InstallAndRun();
+
+	BOOL set_pid = DriveControl.SetPid(6536);
+	if (set_pid == TRUE)
+	{
+		printf("[*] PID = %d \n", set_pid);
+	}
+
+	system("pause");
+	return 0;
+}
+```
+
+Running the above code will automatically bind to the process and output the binding status, as shown in the following figure
+
+<img width="656" height="326" alt="image" src="https://github.com/user-attachments/assets/94cc1186-1641-4d9b-b2c4-c00bf2da6c15" />
